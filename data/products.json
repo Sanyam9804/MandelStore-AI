@@ -1,0 +1,142 @@
+{
+  "P101": {
+    "product_id": "P101",
+    "name": "Nike Running Shoes",
+    "category": "Shoes",
+    "brand": "Nike",
+    "price": 4999
+  },
+  "P102": {
+    "product_id": "P102",
+    "name": "Adidas Sneakers",
+    "category": "Shoes",
+    "brand": "Adidas",
+    "price": 3999
+  },
+  "P103": {
+    "product_id": "P103",
+    "name": "Puma Sports Shoes",
+    "category": "Shoes",
+    "brand": "Puma",
+    "price": 2999
+  },
+  "P104": {
+    "product_id": "P104",
+    "name": "Reebok Training Shoes",
+    "category": "Shoes",
+    "brand": "Reebok",
+    "price": 3499
+  },
+  "P105": {
+    "product_id": "P105",
+    "name": "Apple AirPods Pro",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 24999
+  },
+  "P106": {
+    "product_id": "P106",
+    "name": "Boat Rockerz 450",
+    "category": "Electronics",
+    "brand": "Boat",
+    "price": 1499
+  },
+  "P107": {
+    "product_id": "P107",
+    "name": "Sony WH-CH520",
+    "category": "Electronics",
+    "brand": "Sony",
+    "price": 4499
+  },
+  "P108": {
+    "product_id": "P108",
+    "name": "Samsung Galaxy Buds FE",
+    "category": "Electronics",
+    "brand": "Samsung",
+    "price": 6999
+  },
+  "P109": {
+    "product_id": "P109",
+    "name": "Apple iPhone 15",
+    "category": "Smartphones",
+    "brand": "Apple",
+    "price": 69999
+  },
+  "P110": {
+    "product_id": "P110",
+    "name": "Samsung Galaxy S24",
+    "category": "Smartphones",
+    "brand": "Samsung",
+    "price": 74999
+  },
+  "P111": {
+    "product_id": "P111",
+    "name": "Google Pixel 9",
+    "category": "Smartphones",
+    "brand": "Google",
+    "price": 79999
+  },
+  "P112": {
+    "product_id": "P112",
+    "name": "Dell Inspiron 15",
+    "category": "Laptops",
+    "brand": "Dell",
+    "price": 55999
+  },
+  "P113": {
+    "product_id": "P113",
+    "name": "MacBook Air M3",
+    "category": "Laptops",
+    "brand": "Apple",
+    "price": 114999
+  },
+  "P114": {
+    "product_id": "P114",
+    "name": "HP Pavilion 14",
+    "category": "Laptops",
+    "brand": "HP",
+    "price": 64999
+  },
+  "P115": {
+    "product_id": "P115",
+    "name": "Lenovo IdeaPad Slim 5",
+    "category": "Laptops",
+    "brand": "Lenovo",
+    "price": 58999
+  },
+  "P116": {
+    "product_id": "P116",
+    "name": "Titan Neo Watch",
+    "category": "Watches",
+    "brand": "Titan",
+    "price": 4999
+  },
+  "P117": {
+    "product_id": "P117",
+    "name": "Fastrack Reflex",
+    "category": "Watches",
+    "brand": "Fastrack",
+    "price": 2499
+  },
+  "P118": {
+    "product_id": "P118",
+    "name": "Noise ColorFit Pro",
+    "category": "Watches",
+    "brand": "Noise",
+    "price": 3499
+  },
+  "P119": {
+    "product_id": "P119",
+    "name": "Atomic Habits",
+    "category": "Books",
+    "brand": "Penguin",
+    "price": 499
+  },
+  "P120": {
+    "product_id": "P120",
+    "name": "Deep Work",
+    "category": "Books",
+    "brand": "Grand Central",
+    "price": 599
+  }
+}
